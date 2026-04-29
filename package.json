@@ -10,9 +10,10 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "generate:skills": "node ./scripts/generate-skills-md.mjs",
     "validate:w3c": "node ./scripts/validate-w3c.js",
     "pagespeed": "npx lighthouse http://localhost:4321 --output html --output-path reports/lighthouse.html",
-    "check:links": "linkinator ./dist"
+    "check:links": "npx linkinator ./dist"
   },
   "overrides": {
     "vite": "7"
