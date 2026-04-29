@@ -35,7 +35,8 @@
     "@fullhuman/postcss-purgecss": "8.0.0",
     "lighthouse": "13.0.1",
     "w3c-html-validator": "2.2.0",
-    "yup": "1.7.1"
+    "yup": "1.7.1",
+    "prettier-plugin-astro": "0.14.1"
   },
   "optionalDependencies": {
     "@tabler/icons": "3.41.1",

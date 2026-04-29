@@ -28,10 +28,7 @@ export default defineConfig({
     plugins: [tailwindcss()],
     css: {
       preprocessorOptions: {
-        scss: {
-          // Makes SCSS variables available globally without repetitive imports.
-          additionalData: `@use "./src/styles/variables.scss" as *;`,
-        },
+        scss: {},
       },
     },
   },

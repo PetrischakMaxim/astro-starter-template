@@ -37,6 +37,12 @@
       "skillPath": "html/SKILL.md",
       "computedHash": "4226da4aa3b024a1229a37ce6863b429b8cdfbde5aa13769910beb830ac7fd3f"
     },
+    "modern-javascript-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "skillPath": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
+      "computedHash": "35ec9acf08dabb77ca240330d10dd1a562ca869fe75e67ae12c4e472eb7fe498"
+    },
     "performance-lighthouse-runner": {
       "source": "jeremylongshore/claude-code-plugins-plus-skills",
       "sourceType": "github",

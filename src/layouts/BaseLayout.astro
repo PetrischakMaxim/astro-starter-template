@@ -2,6 +2,7 @@
 // This is the minimal global layout wrapper: it only wires up <head> metadata and a slot.
 import BaseHead from "@components/BaseHead.astro";
 
+
 interface Props {
   // Optional page title passed down to BaseHead.
   title?: string;
@@ -21,5 +22,8 @@ const { title, description } = Astro.props as Props;
   <body>
     <!-- Page content is rendered here. -->
     <slot />
+
+    <!-- Global JavaScript entry point for DOM-ready logic. -->
+    <script src="../scripts/main.js"></script>
   </body>
 </html>
