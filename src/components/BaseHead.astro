@@ -13,6 +13,10 @@ interface Props {
   canonical?: string;
   // Optional page-specific OG image path.
   image?: string;
+  // Optional alternative text for OG/Twitter image accessibility metadata.
+  imageAlt?: string;
+  // Optional robots directive override (defaults to index/follow).
+  robots?: string;
 }
 
 const {
@@ -20,6 +24,8 @@ const {
   description = SITE.seo.defaultDescription,
   canonical,
   image = SITE.seo.defaultOGImage,
+  imageAlt = `${SITE.name} preview image`,
+  robots = "index,follow",
 } = Astro.props as Props;
 
 // Build a full absolute URL for Open Graph image previews.
@@ -36,6 +42,8 @@ const finalTitle = title === SITE.seo.defaultTitle ? title : SITE.seo.titleTempl
 <title>{finalTitle}</title>
 <meta name="description" content={description} />
 <meta name="generator" content={Astro.generator} />
+<meta name="author" content={SITE.author} />
+<meta name="robots" content={robots} />
 <link rel="canonical" href={canonicalUrl} />
 
 <!-- Language/locale metadata used by browsers and crawlers. -->
@@ -48,6 +56,7 @@ const finalTitle = title === SITE.seo.defaultTitle ? title : SITE.seo.titleTempl
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonicalUrl} />
 <meta property="og:image" content={ogImage} />
+<meta property="og:image:alt" content={imageAlt} />
 <meta property="og:locale" content={SITE.locale} />
 
 <!-- Twitter/X metadata for social cards. -->
@@ -55,6 +64,7 @@ const finalTitle = title === SITE.seo.defaultTitle ? title : SITE.seo.titleTempl
 <meta name="twitter:title" content={finalTitle} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImage} />
+<meta name="twitter:image:alt" content={imageAlt} />
 {SITE.social.twitter && <meta name="twitter:site" content={SITE.social.twitter} />}
 
 <!-- Base font preconnects to improve loading performance for web fonts. -->
