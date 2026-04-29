@@ -12,6 +12,12 @@
       "sourceType": "github",
       "skillPath": ".agents/skills/astro-developer/SKILL.md",
       "computedHash": "d6a3863e96c2f2f60171637c94ae993c3747a11a2856dd6fac4cb9fc7914fde5"
+    },
+    "astro-seo": {
+      "source": "jdevalk/skills",
+      "sourceType": "github",
+      "skillPath": "astro-seo/SKILL.md",
+      "computedHash": "d6978ce9ba3a00206e07dfc96da61fedd10085109e47140746ba4042cea063fb"
     }
   }
 }
