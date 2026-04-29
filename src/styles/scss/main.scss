@@ -1,0 +1,25 @@
+// 7-1 SCSS architecture entry file.
+// Keep imports grouped by layer to make adding/removing parts easy.
+
+// 1) Abstracts: variables, mixins, functions (no CSS output expected).
+@use "abstracts/variables";
+@use "abstracts/mixins";
+
+// 2) Vendors: third-party overrides and compatibility helpers.
+@use "vendors/tailwind-overrides";
+
+// 3) Base: reset and global typography defaults.
+@use "base/reset";
+@use "base/typography";
+
+// 4) Layout: reusable layout objects.
+@use "layout/container";
+
+// 5) Components: small reusable UI pieces.
+@use "components/button";
+
+// 6) Pages: page-specific styling hooks.
+@use "pages/home";
+
+// 7) Themes: theme-level variables/rules.
+@use "themes/default";

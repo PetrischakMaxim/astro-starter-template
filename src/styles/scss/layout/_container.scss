@@ -1,0 +1,8 @@
+// Layout object for centered page content.
+@use "../abstracts/variables" as *;
+
+.container {
+  width: min(100% - (2 * $space-4), $container-max-width);
+  margin-inline: auto;
+  padding-block: $space-12;
+}

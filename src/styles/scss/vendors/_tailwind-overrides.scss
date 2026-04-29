@@ -1,0 +1,7 @@
+// Vendor layer for Tailwind interoperability.
+// Keep this file for tiny, explicit compatibility tweaks only.
+
+/* Ensure media elements remain predictable when utility classes are not used. */
+img {
+  height: auto;
+}

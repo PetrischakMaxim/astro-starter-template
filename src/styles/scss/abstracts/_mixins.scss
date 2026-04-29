@@ -1,0 +1,12 @@
+// Reusable mixins for custom SCSS blocks.
+@use "sass:map";
+@use "variables" as *;
+
+// Media query helper: @include respond(md) { ... }
+@mixin respond($breakpoint) {
+  @if map.has-key($breakpoints, $breakpoint) {
+    @media (min-width: map.get($breakpoints, $breakpoint)) {
+      @content;
+    }
+  }
+}

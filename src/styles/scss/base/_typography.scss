@@ -1,0 +1,22 @@
+// Base typography defaults for the whole site.
+@use "../abstracts/variables" as *;
+
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  line-height: 1.6;
+  color: $color-text;
+  background: $color-bg;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  margin: 0 0 $space-4;
+}
+
+p {
+  margin: 0;
+  color: $color-muted;
+  font-size: $font-size-lg;
+}
