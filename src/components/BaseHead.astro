@@ -1,0 +1,61 @@
+---
+// This component centralizes default SEO/meta tags and social preview tags for all pages.
+import { SITE } from "../../site-constants.mjs";
+
+interface Props {
+  // Optional page-specific title to override the global default title.
+  title?: string;
+  // Optional page-specific description to override the global default description.
+  description?: string;
+  // Optional canonical URL; if omitted, Astro's current URL is used.
+  canonical?: string;
+  // Optional page-specific OG image path.
+  image?: string;
+}
+
+const {
+  title = SITE.seo.defaultTitle,
+  description = SITE.seo.defaultDescription,
+  canonical,
+  image = SITE.seo.defaultOGImage,
+} = Astro.props as Props;
+
+// Build a full absolute URL for Open Graph image previews.
+const ogImage = new URL(image, SITE.url).toString();
+// Use the provided canonical URL or fall back to the current request URL.
+const canonicalUrl = canonical ?? Astro.url.toString();
+// Build the final <title> value with the configured template when a custom title is provided.
+const finalTitle = title === SITE.seo.defaultTitle ? title : SITE.seo.titleTemplate.replace("%s", title);
+---
+
+<!-- Core document metadata used by search engines and social crawlers. -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{finalTitle}</title>
+<meta name="description" content={description} />
+<meta name="generator" content={Astro.generator} />
+<link rel="canonical" href={canonicalUrl} />
+
+<!-- Language/locale metadata used by browsers and crawlers. -->
+<meta http-equiv="content-language" content={SITE.locale} />
+
+<!-- Open Graph metadata for rich link previews. -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:title" content={finalTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={ogImage} />
+<meta property="og:locale" content={SITE.locale} />
+
+<!-- Twitter/X metadata for social cards. -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={finalTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImage} />
+{SITE.social.twitter && <meta name="twitter:site" content={SITE.social.twitter} />}
+
+<!-- Base font preconnects to improve loading performance for web fonts. -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
