@@ -1,7 +1,7 @@
 // Base stylesheet: reset + minimal global defaults for quick project start.
 
 // Import design tokens so these values stay centralized.
-@use "./variables.scss" as *;
+@use "variables" as *;
 
 // Basic reset so layout is more predictable across browsers.
 *,

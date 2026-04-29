@@ -1,8 +1,8 @@
 ---
 // This is the minimal homepage that demonstrates layout usage and starter styles.
-import BaseLayout from "../layouts/BaseLayout.astro";
-import { SITE } from "../../site-constants.mjs";
-import "../styles/base.scss";
+import BaseLayout from "@layouts/BaseLayout.astro";
+import { SITE } from "site-constants.mjs";
+import "@styles/global.css";
 ---
 
 <BaseLayout title={SITE.name} description={SITE.description}>
