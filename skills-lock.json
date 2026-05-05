@@ -1,17 +1,47 @@
 {
   "version": 1,
   "skills": {
+    "accessibility-a11y": {
+      "source": "mindrally/skills",
+      "sourceType": "github",
+      "skillPath": "accessibility-a11y/SKILL.md",
+      "computedHash": "2a5433411908079a2acff8e0c600beaa87504182813129c94a7308eb4c9096a8"
+    },
     "astro": {
       "source": "astrolicious/agent-skills",
       "sourceType": "github",
       "skillPath": "skills/astro/SKILL.md",
       "computedHash": "3a70f9666e7b6a03efb939b7e62938f4d3a6a5d956b2cc3c10011fda6ba27e9b"
     },
+    "astro-audit": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "astro-audit/SKILL.md",
+      "computedHash": "8bff850047616e04a9dcb3ca8da350679294b7a2627e8f6f3aed10a1d1e54c74"
+    },
     "astro-developer": {
       "source": "withastro/astro",
       "sourceType": "github",
       "skillPath": ".agents/skills/astro-developer/SKILL.md",
       "computedHash": "d6a3863e96c2f2f60171637c94ae993c3747a11a2856dd6fac4cb9fc7914fde5"
+    },
+    "astro-forms": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "astro-forms-v3/SKILL.md",
+      "computedHash": "4655ff5333b784ad04283d565d873ee812aaed2996e6911ad321152141f77ac2"
+    },
+    "astro-images": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "astro-images/SKILL.md",
+      "computedHash": "8ca9bcdbb8408ffd8bd48edd14f136c00e6f5713f3ae27c2787e4c4a296c9663"
+    },
+    "astro-performance": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "astro-performance/SKILL.md",
+      "computedHash": "5ced42d5f0efc6106dd1265fb235094ffcc21effc39fca1cae243f6f9025df70"
     },
     "astro-seo": {
       "source": "jdevalk/skills",
@@ -25,6 +55,42 @@
       "skillPath": "skills/bem-structure/SKILL.md",
       "computedHash": "71cfa8c01894fabceb4d53d231f912a476cff5975466b0d80e99314d3851ac7e"
     },
+    "component-architecture": {
+      "source": "mgd34msu/goodvibes-plugin",
+      "sourceType": "github",
+      "skillPath": "plugins/goodvibes/skills/outcome/component-architecture/SKILL.md",
+      "computedHash": "36e1ed8f6cddf2cf3820691140cdc01d27a5ab308ace9b3d0ed6e9db42615309"
+    },
+    "content-collections": {
+      "source": "jackspace/claudeskillz",
+      "sourceType": "github",
+      "skillPath": "skills/content-collections/SKILL.md",
+      "computedHash": "eca926c365ff022169dda5d74611884f385e87b6d892fea0ebd4fd87ebd92120"
+    },
+    "content-strategy": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/content-strategy/SKILL.md",
+      "computedHash": "e1ab02527702ead90a9e5774cfe1be9a222bdcc6e861f2cae778ad7cc293f225"
+    },
+    "deployment": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "deployment/SKILL.md",
+      "computedHash": "d916ee8f85c9a3c72c8932c09b9c5c3b692175ff106b8b2c676bb02b31fce241"
+    },
+    "design-tokens": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "design-tokens/SKILL.md",
+      "computedHash": "3f45ca340600e0fe0e3da1ae89a9252aa16aa3dee379bb111812189c9f30135b"
+    },
+    "error-pipeline": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "error-pipeline/SKILL.md",
+      "computedHash": "ffe18c1005fc0a92a8678169b55c77e8c8a35d003efac63c3ee625f4f12aa569"
+    },
     "gsap": {
       "source": "heygen-com/hyperframes",
       "sourceType": "github",
@@ -37,17 +103,47 @@
       "skillPath": "html/SKILL.md",
       "computedHash": "4226da4aa3b024a1229a37ce6863b429b8cdfbde5aa13769910beb830ac7fd3f"
     },
+    "image-optimization": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "skillPath": "skills/seo/on-page/image-optimization/SKILL.md",
+      "computedHash": "790b50241759efc0adc12d066dd107f2bd8d40577942bfe6581cacf3079e4edf"
+    },
     "modern-javascript-patterns": {
       "source": "wshobson/agents",
       "sourceType": "github",
       "skillPath": "plugins/javascript-typescript/skills/modern-javascript-patterns/SKILL.md",
       "computedHash": "35ec9acf08dabb77ca240330d10dd1a562ca869fe75e67ae12c4e472eb7fe498"
     },
+    "page-cro": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/page-cro/SKILL.md",
+      "computedHash": "97fa14549ae123830f1096821a0aadc898f48542c0473897e0bc3d0c90b024f4"
+    },
     "performance-lighthouse-runner": {
       "source": "jeremylongshore/claude-code-plugins-plus-skills",
       "sourceType": "github",
       "skillPath": "planned-skills/generated/05-frontend-dev/performance-lighthouse-runner/SKILL.md",
       "computedHash": "b5f4671cac3f8b6a812a415ddff6f9ed9e37a0daee7260951a479321fca3d509"
+    },
+    "playwright-best-practices": {
+      "source": "currents-dev/playwright-best-practices-skill",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "6db654e753257e642d6507d59b4fc633a2382e93429748ba0fb6817c23ef5216"
+    },
+    "schema-entity-graph": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "schema-skill/SKILL.md",
+      "computedHash": "1534d09e98a8a80859e7c352741ab8c786798542701009464f66e028e4c49acf"
+    },
+    "schema-markup": {
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github",
+      "skillPath": "skills/schema-markup/SKILL.md",
+      "computedHash": "7e94629c1bafd6459b4f113237655a98761438eb1b26aa15c440351f79a86d2e"
     },
     "scss-best-practices": {
       "source": "mindrally/skills",
@@ -60,6 +156,12 @@
       "sourceType": "github",
       "skillPath": "skills/seo-audit/SKILL.md",
       "computedHash": "8d29f46f5d494dd41d65b7d1539b0e4bd7e1b5f4d73b8316cd1e744764705594"
+    },
+    "soborbo-tracking": {
+      "source": "soborbo/claudeskills",
+      "sourceType": "github",
+      "skillPath": "tracking/SKILL.md",
+      "computedHash": "4b96041a85bb0c2008c692bc0deaec8cf09f1f6129618a86b9b5dfbc96c6e550"
     },
     "tailwindcss": {
       "source": "hairyf/skills",
